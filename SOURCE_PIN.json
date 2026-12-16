@@ -1,0 +1,15 @@
+{
+  "paper": "https://arxiv.org/abs/2006.09638v4",
+  "pdf": "https://arxiv.org/pdf/2006.09638v4",
+  "title": "Approximate Gradient Coding with Optimal Decoding",
+  "authors": [
+    "Margalit Glasgow",
+    "Mary Wootters"
+  ],
+  "version": "v4,6August2021",
+  "pdf_sha256": "a65c054de3c626a6cda3c2b50b30fd0144650775e26e3247d08040aa2558f793",
+  "pages": 30,
+  "extracted_lines": 2212,
+  "implementation_target": "DefinitionII.2,Equation3,SectionIII component characterization; own two-worker restoration extension",
+  "source_code": "No code link observed in inspected author research listing and full paper; not a claim that no code exists."
+}

@@ -1,0 +1,17 @@
+{
+  "index.html": "f92a7aaa67969bee312cb6906bdd51fc353a5d97ce97e00dab0a75a694b0aedd",
+  "app.js": "624a77c272351ce1a222b0377ed4d7d7893d7f2e01ba55304a3d8b23ced23d82",
+  "presentation.js": "ccbda5bb832f0c01c093df66aeab875df013d2760dfd7b96e870ee176f68e3ab",
+  "study.json": "49ffef4dd4a9cd022236e7c4103341ef38a9aa49e702cf68d5e968a888a8507d",
+  "data-hash.txt": "7a56266eacd7a6f364b260c257b91fed01697da470b57a9ac1bcf44e6fbb0d94",
+  "graph-cube.json": "e331faa481800bcb931358592d26e262be2d4f131b3ee0fd518c007d7f23095e",
+  "graph-mobius.json": "0e0f5f1d74b3a961d9ccf6acf9f11ebddce4db0e374c94b67194ada5ea544b86",
+  "graph-prism.json": "764a0e583694aa3ebbd8601da500d8c616b514d8b462401971aff706f8d64b21",
+  "graph-k33.json": "20c8e8ee55c77f52f07eb3cd1d1f8da6c8442b839c7f879c5dfef74fff02801c",
+  "fonts/fraunces-OFL.txt": "bdf4c22802eaf804f998195871c6b8938aac2ac14b2d78a8bd66a6f1eced833b",
+  "fonts/fraunces-SOURCE.txt": "8ba1c397f3eb66636d63f2afe0da34b343d49996bfe14987ce9c5464033d9920",
+  "fonts/fraunces-normal-100-900-latin.woff2": "a13be4a478091af9a71cf3dbeef2c8e94ef1f7a4e26cea745eb1cb9114faae98",
+  "fonts/source-sans-3-normal-200-900-latin.woff2": "587435ca9d90732b8c1ce4958222c6ad3ade2b875500188e1d318efbcb61f4c5",
+  "fonts/source-sans-OFL.txt": "ed86f375d70bd39238d13b2ba5bd3bed20b3fe4847fa1356a63f380d2b26a8a5",
+  "fonts/source-sans-SOURCE.txt": "a7af8df3351bbea9971717df864a12371e02215663ddf9f2a6ad2cbb93568e18"
+}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "masks": 9216,
+  "rational_normal_equation_solves": 9216,
+  "numpy_lstsq_checks": 9216,
+  "all_repair_choices_checked": true,
+  "numeric_tolerance": 1e-10,
+  "scope": "Finite source projection and every frozen restoration choice; no timing/hardware/convergence claim."
+}

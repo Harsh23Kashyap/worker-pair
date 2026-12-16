@@ -1,0 +1,7 @@
+# Worker Pair — application design
+
+A compact recovery desk, not a paper viewer. Warm oat canvas, espresso text, restrained brick accent, Fraunces headings and Source Sans3 task text. Contrast checked in light/dark. The main question is which two absent workers to restore; graph, stage and plans carry the hierarchy. Do not copy Pauli Margin’s mineral/petrol typography or vertical policy list.
+
+Opening states the finite finding87/8166 and one useful exact example. A graph-first workspace has a left control rail for four topologies, a decimal survival mask and12/9explicit worker buttons; right shows before/intermediate/final graph and coefficient loss. Recoveries are visible as highlighted edges. Radio-like policy buttons compare greedy, joint pair and fixed order. Three explicit step buttons and finite playback, no simulated live-server activity. Component table explains why a pattern loses information. Single lookahead pair’s intermediate order is only canonical, not itself one-step optimal.
+
+All9216masks are actual saved outputs. Case navigation accesses original rows; browser parity projection gives diagram coefficients and must agree with saved exactloss at each stage before rendering. SHA-bound graph payloads, error/retryhidecontrols, local notes+realexports, source references and concise disclosures. Original source characterization and own finite extension clearly separated. No sourcePDF/contact/QA public. Manual spoken-reader/OS-motion/fullSVG/print/drag/multibrowser gaps explicit, no fabricated score. No new outreach.
