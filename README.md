@@ -6,9 +6,9 @@ A finite worker-restoration study related to Margalit Glasgow and Mary Wootters�
 
 ## Finding
 
-Choosing the best immediate repair twice misses the best joint pair in **87 of 8,166 primary failure patterns**. All other primary cases tie. One Möbius-ladder case starts with squared coefficient error4: greedy restoration ends at4/3, while a different pair reaches0. Both restore exactly two workers; joint search uses more planning computation.
+Choosing the best immediate repair twice misses the best joint pair in **87 of 8,166 primary failure patterns**. All other primary cases tie. One Möbius-ladder case starts with squared coefficient error 4: greedy restoration ends at 4/3, while a different pair reaches 0. Both restore exactly two workers; joint search uses more planning computation.
 
-The complete frozen census has9,216 survivor masks on four authored small cubic graphs. The cube and Möbius ladder are primary; triangular prism andK3,3 are secondary. There is no random graph search, post-outcome tuning or sampling confidence interval. Every mask and all positive-regret witnesses remain available.
+The complete frozen census has 9,216 survivor masks on four authored small cubic graphs. The cube and Möbius ladder are primary; triangular prism and K3,3 are secondary. There is no random graph search, post-outcome tuning or sampling confidence interval. Every mask and all positive-regret witnesses remain available.
 
 ## What is reproduced and extended
 
