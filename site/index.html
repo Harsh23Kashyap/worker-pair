@@ -3,6 +3,20 @@
 @media(max-width:1000px){.hero{gap:40px}h1{font-size:calc(62px * var(--font-scale))}.workspace{grid-template-columns:210px minmax(0,1fr);gap:25px}.controls{padding:16px}.recovery{grid-template-columns:1fr}.readout{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:0 20px;padding:0}.readout>span{grid-column:1/-1}.readout>strong{font-size:calc(54px * var(--font-scale))}.readout>p{margin:10px 0}.readout #comparison{grid-column:1/-1;margin-top:14px}.readout #regret{grid-column:1/-1}nav{gap:15px}}@media(max-width:650px){.mast,main,footer{width:calc(100% - 36px)}.mast{align-items:start;padding:22px 0;gap:15px}.brand{font-size:calc(24px * var(--font-scale))}nav{flex-wrap:wrap;justify-content:end;max-width:140px;font-size:calc(13px * var(--font-scale));gap:8px 12px}.hero{display:block;padding:45px 0 35px}h1{font-size:calc(51px * var(--font-scale))}.lead{font-size:calc(20px * var(--font-scale))}.opening{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;margin-top:26px}.opening strong{font-size:calc(80px * var(--font-scale))}.opening>div{gap:25px}.section-head{display:block;margin-bottom:24px}.section-head>p{text-align:left}.section-head h2{font-size:calc(31px * var(--font-scale))}.workspace{display:block}.controls{margin-bottom:28px}.graph-options{grid-template-columns:repeat(4,minmax(0,1fr))}.worker-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.controls .presets{margin:14px 0 20px}.case-header h3{font-size:calc(27px * var(--font-scale))}.readout>strong{font-size:calc(47px * var(--font-scale))}.readout{display:block}.recovery{gap:10px}#comparison{max-width:350px}.stage-bar button{flex:1 1 130px}.evidence{margin-top:55px}.evidence h2{font-size:calc(32px * var(--font-scale))}footer{flex-direction:column;gap:10px}.graph-options button{overflow-wrap:anywhere}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}@media print{#ui-toolbar,#ui-edit-bar,dialog,nav,.controls,.actions,.stage-bar{display:none!important}body{background:white;color:#222}.mast,main,footer{width:100%}.hero,.workspace,.recovery{display:block}.evidence{margin-top:30px}footer{padding-bottom:0}}
 #ui-toolbar{position:fixed;right:20px;bottom:20px;display:flex;align-items:center;gap:5px;background:var(--surface);border:1px solid var(--line);padding:7px;z-index:50;max-width:calc(100vw - 30px);flex-wrap:wrap;box-shadow:0 6px 24px #392d2420}#ui-toolbar button{padding:5px 8px;min-height:36px;font-size:13px}#font-label{font-size:13px}.toolbar-grip{cursor:grab;touch-action:none;padding:8px;color:var(--muted)}#ui-edit-bar{position:fixed;left:20px;bottom:90px;right:20px;background:var(--surface);border:1px solid var(--line);padding:12px;z-index:60;display:flex;align-items:center;gap:12px;flex-wrap:wrap}#ui-edit-bar span{font-size:14px}dialog{width:min(900px,calc(100vw - 30px));max-height:90vh;overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:25px}dialog::backdrop{background:#20170f99}#editor-area{font-family:monospace;font-size:14px;width:100%}@media(max-width:650px){#ui-toolbar{right:15px;bottom:15px;max-width:calc(100vw - 30px)}#ui-toolbar button{min-height:36px}#ui-edit-bar{left:15px;right:15px}}@media print{#ui-toolbar,#ui-edit-bar,dialog{display:none!important}}
 h1,h2,h3{overflow-wrap:anywhere;hyphens:auto}
+
+
+@media (max-width: 720px) {
+  #ui-toolbar {
+    position: static;
+    width: fit-content;
+    margin: 1rem auto;
+    box-shadow: none;
+  }
+
+  #ui-toolbar .toolbar-grip {
+    display: none;
+  }
+}
 </style></head><body><a class="skip" href="#desk-title">Skip to recovery desk</a>
 <header class="mast"><a class="brand" href="#">Worker Pair<span>A gradient-coding recovery desk</span></a><nav aria-label="Main"><a href="#desk-title">Try a recovery</a><a href="#evidence">Study notes</a><button id="theme" aria-label="Light / dark theme">Light / dark</button></nav></header>
 <main id="ui-content">
