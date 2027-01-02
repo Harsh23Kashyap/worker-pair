@@ -17,3 +17,12 @@ h1,h2,h3{overflow-wrap:anywhere;hyphens:auto}
     display: none;
   }
 }
+
+.coefficient-key { display: none; }
+@media (max-width: 48rem) {
+  #diagram .alpha-label { display: none; }
+  #diagram .vertex-label { font-size: 22px; dominant-baseline: central; transform: translateY(-5px); }
+  .coefficient-key { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr)); gap: 0.5rem 0.75rem; margin: 0.5rem 0; font-size: 0.875rem; }
+  .coefficient-key dt { font-weight: 650; }
+  .coefficient-key dd { margin: 0; font-variant-numeric: tabular-nums; }
+}
